@@ -1,0 +1,31 @@
+{"level":"info","message":"API Gateway is running on port 3000","service":"api-gateway","timestamp":"2026-05-29T10:54:01.498Z"}
+{"level":"info","message":"Identity Service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-05-29T10:54:01.512Z"}
+{"level":"info","message":"Redis URL is undefined","service":"api-gateway","timestamp":"2026-05-29T10:54:01.512Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"api-gateway","timestamp":"2026-05-29T10:54:44.774Z"}
+{"level":"info","message":"Identity Service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-05-29T10:54:44.777Z"}
+{"level":"info","message":"Redis URL is redis://localhost:6379","service":"api-gateway","timestamp":"2026-05-29T10:54:44.777Z"}
+{"level":"info","message":"recieved POST request to /v1/auth/register","service":"api-gateway","timestamp":"2026-05-29T10:57:30.625Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-05-29T10:57:30.626Z"}
+{"level":"info","message":"Received response with status code 404 from identity service","service":"api-gateway","timestamp":"2026-05-29T10:57:30.674Z"}
+{"level":"error","message":"SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON\n    at JSON.parse (<anonymous>)\n    at userResDecorator (/home/ramiz/projects/social-media-microservices/api-gateway/src/server.js:67:23)\n    at /home/ramiz/projects/social-media-microservices/api-gateway/node_modules/express-http-proxy/app/steps/decorateUserRes.js:69:14\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)","service":"api-gateway","timestamp":"2026-05-29T10:57:30.675Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"api-gateway","timestamp":"2026-05-29T10:58:42.956Z"}
+{"level":"info","message":"Identity Service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-05-29T10:58:42.962Z"}
+{"level":"info","message":"Redis URL is redis://localhost:6379","service":"api-gateway","timestamp":"2026-05-29T10:58:42.962Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"api-gateway","timestamp":"2026-05-29T10:58:48.652Z"}
+{"level":"info","message":"Identity Service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-05-29T10:58:48.656Z"}
+{"level":"info","message":"Redis URL is redis://localhost:6379","service":"api-gateway","timestamp":"2026-05-29T10:58:48.657Z"}
+{"level":"info","message":"recieved POST request to /v1/auth/register","service":"api-gateway","timestamp":"2026-05-29T10:58:53.094Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-05-29T10:58:53.095Z"}
+{"level":"info","message":"Received response with status code 201 from identity service","service":"api-gateway","timestamp":"2026-05-29T10:58:53.307Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"api-gateway","timestamp":"2026-05-29T10:59:32.758Z"}
+{"level":"info","message":"Identity Service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-05-29T10:59:32.760Z"}
+{"level":"info","message":"Redis URL is redis://localhost:6379","service":"api-gateway","timestamp":"2026-05-29T10:59:32.761Z"}
+{"level":"info","message":"recieved POST request to /v1/auth/register","service":"api-gateway","timestamp":"2026-05-29T10:59:38.507Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-05-29T10:59:38.507Z"}
+{"level":"info","message":"Received response with status code 400 from identity service","service":"api-gateway","timestamp":"2026-05-29T10:59:38.536Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"api-gateway","timestamp":"2026-05-29T11:05:05.351Z"}
+{"level":"info","message":"Identity Service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-05-29T11:05:05.355Z"}
+{"level":"info","message":"Redis URL is redis://localhost:6379","service":"api-gateway","timestamp":"2026-05-29T11:05:05.355Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"api-gateway","timestamp":"2026-05-29T11:05:06.325Z"}
+{"level":"info","message":"Identity Service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-05-29T11:05:06.328Z"}
+{"level":"info","message":"Redis URL is redis://localhost:6379","service":"api-gateway","timestamp":"2026-05-29T11:05:06.328Z"}
